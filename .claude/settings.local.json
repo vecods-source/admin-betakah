@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(del \"C:\\\\Projects\\\\betakah project\\\\admin\\\\src\\\\lib\\\\theme-store.ts\")",
+      "Bash(del \"C:\\\\Projects\\\\betakah project\\\\admin\\\\src\\\\components\\\\ThemeProvider.tsx\")",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
